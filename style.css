@@ -1,0 +1,38 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #252525;
+    font-family: "Baloo Tamma 2", cursive;
+}
+
+.m-heading {
+    font-family: "Roboto Slab", cursive;
+}
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(woodlifter2.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.upper_row {
+    color:white;
+    font-size: 30px;
+}
+
+.middle_row {
+    color: yellow;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.lower_row {
+    color:white;
+    font-size: 30px;
+}
